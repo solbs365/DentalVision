@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos y modelos: no se suben (pesan mucho y las licencias son no comerciales)
+data/*
+!data/README.md
+models/*
+!models/README.md
+
+# Salidas de entrenamiento y resultados
+runs/
+results/
+*.pt
+*.pth
+*.onnx
+
+# Mac
+.DS_Store

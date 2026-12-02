@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+numpy
+scikit-learn
+matplotlib
+gradio
+grad-cam
+ipykernel
