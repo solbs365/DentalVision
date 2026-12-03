@@ -237,3 +237,5 @@ results/
 
 # Mac
 .DS_Store
+
+.vscode/
