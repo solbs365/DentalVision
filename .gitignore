@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# para no subir los modelos 
+data/
+models/
+runs/
+results/
+.vscode/
+*.pt
